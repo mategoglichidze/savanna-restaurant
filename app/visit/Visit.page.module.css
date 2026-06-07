@@ -1,0 +1,211 @@
+.visitPage {
+  padding-top: 80px;
+  min-height: 100vh;
+}
+
+.visitContent {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: calc(100vh - 80px);
+}
+
+/* ── LEFT ── */
+.visitInfo {
+  padding: 80px 64px;
+  border-right: 1px solid rgba(200, 136, 42, 0.1);
+}
+
+.eyebrow {
+  margin-bottom: 20px;
+}
+
+.visitHeading {
+  font-family: var(--serif);
+  font-size: clamp(36px, 4vw, 64px);
+  font-weight: 400;
+  color: var(--cream);
+  margin-bottom: 20px;
+  line-height: 1.1;
+}
+
+.visitNote {
+  font-size: 14px;
+  font-weight: 300;
+  color: rgba(242, 235, 217, 0.55);
+  line-height: 1.7;
+  margin-bottom: 56px;
+  max-width: 380px;
+}
+
+.detailGroup {
+  margin-bottom: 40px;
+}
+
+.detailLabel {
+  font-family: var(--sans);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 12px;
+}
+
+.detailValue {
+  font-size: 15px;
+  font-weight: 300;
+  color: var(--cream);
+  line-height: 1.8;
+}
+
+.closed {
+  color: var(--gold);
+}
+
+/* ── RIGHT: FORM ── */
+.formWrap {
+  padding: 80px 64px;
+  background: var(--dark-3);
+}
+
+.formTitle {
+  font-family: var(--serif);
+  font-size: 36px;
+  font-weight: 400;
+  color: var(--cream);
+  margin-bottom: 8px;
+}
+
+.formSubtitle {
+  font-size: 13px;
+  font-weight: 300;
+  color: var(--text-muted);
+  margin-bottom: 48px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+}
+
+.formGroup {
+  margin-bottom: 28px;
+}
+
+.formLabel {
+  display: block;
+  font-family: var(--sans);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 10px;
+}
+
+.formInput,
+.formTextarea {
+  width: 100%;
+  background: rgba(200, 165, 100, 0.06);
+  border: 1px solid rgba(200, 165, 100, 0.15);
+  color: var(--cream);
+  font-family: var(--sans);
+  font-size: 14px;
+  font-weight: 300;
+  padding: 14px 16px;
+  outline: none;
+  transition: border-color 0.2s;
+  appearance: none;
+  border-radius: 0;
+}
+
+.formInput:focus,
+.formTextarea:focus {
+  border-color: rgba(200, 136, 42, 0.5);
+}
+
+.formInput::placeholder,
+.formTextarea::placeholder {
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+.formTextarea {
+  height: 100px;
+  resize: vertical;
+}
+
+.formRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.btnSubmit {
+  width: 100%;
+  background: var(--gold);
+  color: var(--dark);
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  padding: 18px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin-top: 8px;
+  border-radius: 0;
+}
+
+.btnSubmit:hover {
+  background: var(--gold-light);
+}
+
+/* ── SUCCESS STATE ── */
+.formSuccess {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 80px 0;
+  height: 100%;
+}
+
+.successIcon {
+  width: 56px;
+  height: 56px;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+  color: var(--gold);
+}
+
+.successIcon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.successTitle {
+  font-family: var(--serif);
+  font-size: 32px;
+  font-weight: 400;
+  color: var(--cream);
+  margin-bottom: 16px;
+}
+
+.successBody {
+  font-size: 14px;
+  font-weight: 300;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+.successBody strong {
+  color: var(--cream-dim);
+  font-weight: 400;
+}
